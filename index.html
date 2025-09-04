@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SalaMaster - Sistema de Gerenciamento de Salas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">SalaMaster</div>
+                <ul class="nav-links">
+                    <li><a href="#features">Recursos</a></li>
+                    <li><a href="#pricing">Preços</a></li>
+                    <li><a href="#testimonials">Depoimentos</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Revolucione o Gerenciamento das Suas Salas</h1>
+                <p>Sistema completo para gestão de reservas, ocupação e manutenção de salas</p>
+                <a href="#contact" class="btn">Solicitar Demonstração</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Recursos Incríveis</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📅</div>
+                    <h3>Reservas Inteligentes</h3>
+                    <p>Sistema de reservas em tempo real com prevenção de conflitos</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Relatórios Detalhados</h3>
+                    <p>Relatórios de ocupação, utilização e custos por sala</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔔</div>
+                    <h3>Notificações Automáticas</h3>
+                    <p>Lembretes automáticos por email e SMS para reservas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Planos Acessíveis</h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Básico</h3>
+                    <div class="price">R$ 199/mês</div>
+                    <ul>
+                        <li>Até 10 salas</li>
+                        <li>Reservas online</li>
+                        <li>Suporte por email</li>
+                    </ul>
+                    <button class="btn assinar-btn" data-plano="Básico">Assinar Agora</button>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>Profissional</h3>
+                    <div class="price">R$ 399/mês</div>
+                    <ul>
+                        <li>Salas ilimitadas</li>
+                        <li>Relatórios avançados</li>
+                        <li>Integração com calendário</li>
+                        <li>Suporte prioritário</li>
+                    </ul>
+                    <button class="btn assinar-btn" data-plano="Profissional">Assinar Agora</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Sob consulta</div>
+                    <ul>
+                        <li>Personalizado</li>
+                        <li>API completa</li>
+                        <li>Implantação dedicada</li>
+                        <li>Suporte 24/7</li>
+                    </ul>
+                    <button class="btn assinar-btn" data-plano="Enterprise">Fale Conosco</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>O que Nossos Clientes Dizem</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"Reduzimos 40% dos conflitos de reserva e melhoramos a ocupação das nossas salas em 65%!"</p>
+                    <strong>- Carlos Silva, Hotel Premium</strong>
+                </div>
+                <div class="testimonial-card">
+                    <p>"O sistema é intuitivo e o suporte é excepcional. Revolucionou nossa gestão de espaços."</p>
+                    <strong>- Maria Santos, Centro de Convenções</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Entre em Contato</h2>
+            </div>
+            <div class="contact-form">
+                <form id="form-contato">
+                    <div class="form-group">
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefone" name="telefone" placeholder="Seu telefone">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 SalaMaster - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modal-titulo">Sucesso!</h2>
+            <p id="modal-mensagem">Operação realizada com sucesso.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
